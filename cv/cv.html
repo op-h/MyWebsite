@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hussein Dheyaa · CV</title>
+<!-- Source of public/Hussein_Dheyaa_CV.pdf. Edit here, then run `npm run cv`.
+     Single column, real text, real links: it has to survive applicant-tracking
+     parsers as well as a human reader. -->
+<style>
+@font-face { font-family: "Fira Sans"; src: url("../fonts/fira-sans-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Fira Sans"; src: url("../fonts/fira-sans-600.woff2") format("woff2"); font-weight: 500 700; }
+@font-face { font-family: "Fira Code"; src: url("../fonts/fira-code.woff2") format("woff2"); font-weight: 300 700; }
+
+@page { size: A4; margin: 14mm 15mm 14mm; }
+:root { --ink: #111827; --muted: #4b5563; --accent: #0f766e; --rule: #d1d5db; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: var(--ink); font: 9.6pt/1.42 "Fira Sans", "Segoe UI", Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+
+header { padding-bottom: 9pt; border-bottom: 1.4pt solid var(--accent); margin-bottom: 4pt; }
+h1 { margin: 0; font-size: 22pt; font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
+.role { margin-top: 2pt; font-size: 11pt; font-weight: 500; color: var(--accent); }
+.open { margin-left: 8pt; padding: 1pt 6pt; border: 0.6pt solid var(--accent); border-radius: 8pt; font-size: 8.4pt; font-weight: 500; vertical-align: 1pt; }
+.contact { margin-top: 6pt; display: flex; flex-wrap: wrap; gap: 2pt 12pt; font-size: 8.8pt; color: var(--muted); }
+.contact a { color: var(--ink); }
+
+h2 {
+  margin: 11pt 0 5pt;
+  padding-bottom: 2pt;
+  font-size: 9pt;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom: 0.6pt solid var(--rule);
+  break-after: avoid;
+}
+
+.item { margin-bottom: 7pt; break-inside: avoid; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+.row h3 { margin: 0; font-size: 10.2pt; font-weight: 600; }
+.date { flex: none; font: 8.4pt "Fira Code", Consolas, monospace; color: var(--muted); }
+.org { color: var(--muted); font-size: 9pt; margin: 0.5pt 0 2.5pt; }
+.item ul li { position: relative; padding-left: 10pt; margin-top: 1.6pt; }
+.item ul li::before { content: ""; position: absolute; left: 1pt; top: 0.62em; width: 4pt; height: 1pt; background: var(--accent); }
+.tech { margin-top: 1.5pt; font: 8.2pt "Fira Code", Consolas, monospace; color: var(--muted); }
+.link { font: 8.2pt "Fira Code", Consolas, monospace; color: var(--accent); }
+
+.certs { display: grid; gap: 2pt; }
+.certs li { display: flex; justify-content: space-between; gap: 8pt; }
+.certs .date { font-size: 8pt; }
+.skills li { margin-bottom: 2pt; }
+.skills b { font-weight: 600; display: inline-block; min-width: 72pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hussein Dheyaa</h1>
+  <p class="role">SOC Analyst · Threat Hunter · Incident Responder <span class="open">Open to SOC L1/L2 roles</span></p>
+  <p class="contact">
+    <a href="mailto:husseindeaaj@gmail.com">husseindeaaj@gmail.com</a>
+    <a href="tel:+9647761781031">+964 776 178 1031</a>
+    <span>Baghdad, Iraq</span>
+    <a href="https://op-h.tech">op-h.tech</a>
+    <a href="https://www.linkedin.com/in/husseindeaa/">linkedin.com/in/husseindeaa</a>
+    <a href="https://github.com/op-h">github.com/op-h</a>
+  </p>
+</header>
+
+<h2>Summary</h2>
+<p>I&rsquo;m a blue team analyst with hands-on experience triaging alerts in Splunk and running investigations in
+ELK/Kibana. I got into defense through offense: a couple of years of CTFs in web exploitation, cryptography and
+reverse engineering. So when an alert comes in, I ask how I would have caused it. I&rsquo;m comfortable in Kali and
+Docker, and I hold INE&rsquo;s incident response, threat hunting and digital forensics certifications (eCIR, eCTHP,
+eCDFP). I also write CTF challenges for other players, and I build my own security tools, including a home SIEM.</p>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><h3>Founder</h3><span class="date">Jun 2024 – Present</span></div>
+  <p class="org">OP Security, a cybersecurity company · Baghdad, Iraq · <a class="link" href="https://opsecurity.dev">opsecurity.dev</a></p>
+  <ul>
+    <li>We help organisations in Iraq with security advice, infrastructure and security frameworks.</li>
+    <li>We post threat briefs and practical security steps in English and Arabic on Instagram at @opsecurity.dev.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Summer Intern</h3><span class="date">Jul 2026 – Aug 2026</span></div>
+  <p class="org">Ministry of Interior, Cybersecurity Directorate · Baghdad, Iraq</p>
+  <ul>
+    <li><b>Took 1st place out of 1,200 participants</b> in the programme&rsquo;s final Capture The Flag.</li>
+    <li>Practised TCP/IP analysis, packet inspection in Wireshark and firewall configuration.</li>
+    <li>Hardened Linux and Windows machines: tighter access control, fewer running services, proper logging.</li>
+    <li>Ran reconnaissance and exploitation with Nmap and Metasploit, then worked the defensive side with incident response and digital forensics.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Security Researcher (Internship)</h3><span class="date">Jul 2025 – Sep 2025</span></div>
+  <p class="org">Middle Technical University, Cybersecurity Engineering Department · Baghdad, Iraq</p>
+  <ul>
+    <li>Ran network assessments covering packet inspection, traffic analysis and firewall configuration.</li>
+    <li>Hardened Linux and Windows systems with Wireshark, Nmap and Metasploit.</li>
+    <li>Wrote Python scripts to automate routine security checks and network scans.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><h3>OPH-S: Home SIEM &amp; Intrusion Detection</h3><a class="link" href="https://github.com/op-h/OPH-S">github.com/op-h/OPH-S</a></div>
+  <ul>
+    <li>Acts as the router&rsquo;s DNS resolver, so every device on the network is visible with nothing installed on it.</li>
+    <li>Leak Check compares the network view with Windows&rsquo; own DNS events (ETW) and names the program or device that gets around protection, such as an app using its own DNS-over-HTTPS.</li>
+    <li>Threat intel from URLhaus, Feodo Tracker, Spamhaus DROP, OpenPhish and Phishing.Database; Windows and Android agents connect over TLS with certificate pinning.</li>
+  </ul>
+  <p class="tech">Rust · Tauri · Windows ETW · Kotlin</p>
+</div>
+<div class="item">
+  <div class="row"><h3>Datacenter Ghost 1 &amp; 2: browser DFIR CTFs</h3><a class="link" href="https://op-h.github.io/datacenter-ghost-ctf/">op-h.github.io/datacenter-ghost-ctf</a></div>
+  <ul>
+    <li>Players correlate 19 log sources in an in-browser SQLite console to catch an insider. The sequel adds nine sources (VPN, MDM, CASB, directory and file-server audit, a seized mailbox) and three convincing suspects, with every answer backed by at least two independent sources.</li>
+  </ul>
+  <p class="tech">HTML · JavaScript · SQLite (WASM)</p>
+</div>
+<div class="item">
+  <div class="row"><h3>SOC Training &amp; Phishing Simulation Platform · Lead Architect</h3><a class="link" href="https://github.com/op-h/Phishing_Simulator">github.com/op-h/Phishing_Simulator</a></div>
+  <ul>
+    <li>Awareness campaigns for phishing, smishing, vishing and whaling, with per-campaign tracking, resilience scoring and exportable audit reports. Led the architecture and a team of three; deployed with Docker and managed Postgres.</li>
+  </ul>
+  <p class="tech">Next.js · TypeScript · PostgreSQL · Prisma · Docker</p>
+</div>
+<div class="item">
+  <div class="row"><h3>wctfsv: Web CTF Solver</h3><a class="link" href="https://github.com/op-h/wctfcv">github.com/op-h/wctfcv</a></div>
+  <ul>
+    <li>Modular CLI for authorized web pentesting: SQLi and XSS detection, directory and subdomain enumeration, header, cookie and source checks, and a chained scan with a JSON report. Multi-threaded, with auth and custom headers.</li>
+  </ul>
+  <p class="tech">Python · Kali Linux</p>
+</div>
+<div class="item">
+  <div class="row"><h3>Kali NetHunter Blueprint</h3><a class="link" href="https://github.com/op-h/kali-nethunter-blueprint">github.com/op-h/kali-nethunter-blueprint</a></div>
+  <ul>
+    <li>Reproducible recipe for full Kali NetHunter on a rooted phone: custom kernel with USB HID and Wi-Fi injection, an RTL8812BU driver as a Magisk module for monitor mode, bootloop-safe flashing with a tested restore path.</li>
+  </ul>
+  <p class="tech">Linux kernel · Shell · Magisk · Android</p>
+</div>
+<div class="item">
+  <div class="row"><h3>HDJLabs: locked-down exams</h3><a class="link" href="https://github.com/op-h/HDJLabs">github.com/op-h/HDJLabs</a></div>
+  <ul>
+    <li>Ships an exam as one encrypted Windows .exe that locks the PC until submission, saves answers encrypted, and re-grades every submission on the teacher&rsquo;s PC so a score can&rsquo;t be faked.</li>
+  </ul>
+  <p class="tech">Rust · Windows 7–11</p>
+</div>
+<div class="item">
+  <div class="row"><h3>Nmap Studio · AudioSeal · Cyberpath</h3><a class="link" href="https://github.com/op-h">github.com/op-h</a></div>
+  <ul>
+    <li>Nmap Studio: free nmap GUI with a live scan countdown, 600+ NSE scripts with risk levels, and HTML, CSV, JSON and Markdown export (Python, Qt).</li>
+    <li>AudioSeal: hides text in audio with LSB steganography and Hamming (7,4) error correction (Python, Flask).</li>
+    <li>Cyberpath: learning-roadmap builder across six tracks, shareable through the URL, WCAG 2.2 AA (vanilla JavaScript).</li>
+  </ul>
+</div>
+
+<h2>Certifications</h2>
+<ul class="certs">
+  <li><span>eCDFP · Certified Digital Forensics Professional, INE</span><span class="date">Sep 2026</span></li>
+  <li><span>eCTHP · Certified Threat Hunting Professional, INE</span><span class="date">Sep 2026</span></li>
+  <li><span>eCIR · Certified Incident Responder, INE</span><span class="date">Aug 2026</span></li>
+  <li><span>ISO/IEC 27001 Information Security Associate, SkillFront</span><span class="date">Aug 2026</span></li>
+  <li><span>SAL1 · Security Analyst Level 1, TryHackMe</span><span class="date">Jul 2026</span></li>
+  <li><span>SOC1 · SOC Level 1, TryHackMe</span><span class="date">Jul 2026</span></li>
+  <li><span>CCEP · Certified Cybersecurity Educator Professional, Red Team Leaders</span><span class="date">Apr 2026</span></li>
+  <li><span>CS50x &amp; CS50 Cybersecurity, Harvard University</span><span class="date">Sep 2024</span></li>
+</ul>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><h3>B.E. in Cybersecurity</h3><span class="date">Oct 2023 – Jun 2027</span></div>
+  <p class="org">Middle Technical University, College of Electrical and Electronic Technology · Baghdad, Iraq · GPA 4.0, grade A (95%)</p>
+  <ul>
+    <li>Coursework: Network Defense, Digital Forensics, Ethical Hacking &amp; Penetration Testing, Cybersecurity Governance, Artificial Intelligence, Web Applications Security.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<ul class="skills">
+  <li><b>Blue team</b> Splunk, Elastic/Kibana, Snort, MITRE ATT&amp;CK, Wireshark, DFIR, threat intel feeds, Windows ETW</li>
+  <li><b>Red team</b> Nmap, Burp Suite, Metasploit, web exploitation, cryptography, reverse engineering</li>
+  <li><b>AI security</b> Prompt injection, LLM jailbreaking</li>
+  <li><b>Languages</b> Python, Rust, TypeScript, SQL, C/C++</li>
+  <li><b>Platform</b> Kali Linux, Kali NetHunter, Docker, Windows hardening</li>
+</ul>
+
+</body>
+</html>

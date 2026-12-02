@@ -1,0 +1,15 @@
+// Serves the built site (dist/) on oph.opsecurity.dev as a static-assets
+// Cloudflare Worker. op-h.tech stays on GitHub Pages; both serve the same
+// build, and <link rel="canonical"> points search engines at op-h.tech.
+// Deploy: npm run build && npx wrangler deploy
+{
+  "name": "oph-site",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "oph.opsecurity.dev", "custom_domain": true }
+  ]
+}

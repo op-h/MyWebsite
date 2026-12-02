@@ -2,30 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>/* Mark that JS is live so reveals may start hidden. If app.js never runs (blocked, 404, or it throws), drop the flag again so nothing stays invisible. */(function(d){d.className+=" js";setTimeout(function(){if(!d.hasAttribute("data-reveals-ready"))d.className=d.className.replace(" js","");},1500);})(document.documentElement);</script>
-<title>Hussein Dheyaa (oph) — SOC Analyst &amp; Threat Hunter</title>
-<meta name="description" content="Hussein Dheyaa (oph) — SOC analyst, threat hunter and incident responder in Baghdad, Iraq. Splunk and ELK alert triage, DFIR, and CTF challenge design.">
+<title>Hussein Dheyaa (oph) · SOC Analyst &amp; Threat Hunter</title>
+<meta name="description" content="Hussein Dheyaa (oph) is a SOC analyst, threat hunter and incident responder in Baghdad, Iraq. He triages alerts in Splunk and ELK, works DFIR cases and designs CTF challenges. Open to SOC L1/L2 roles.">
 <meta name="author" content="Hussein Dheyaa">
 <meta name="theme-color" content="#030305">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://op-h.tech/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23030305'/%3E%3Cpath d='M7 11l4.5 4.5L7 20' fill='none' stroke='%2300ffcc' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M15.5 21h9' stroke='%2300ffcc' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="op-h.tech">
 <meta property="og:url" content="https://op-h.tech/">
-<meta property="og:title" content="Hussein Dheyaa (oph) — SOC Analyst &amp; Threat Hunter">
-<meta property="og:description" content="SOC analyst, threat hunter and incident responder. Splunk and ELK alert triage, DFIR, and CTF challenge design.">
+<meta property="og:title" content="Hussein Dheyaa (oph) · SOC Analyst &amp; Threat Hunter">
+<meta property="og:description" content="SOC analyst, threat hunter and incident responder in Baghdad. Alert triage in Splunk and ELK, DFIR, and CTF challenge design. Open to SOC L1/L2 roles.">
+<meta property="og:image" content="https://op-h.tech/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hussein Dheyaa (oph): SOC Analyst, Threat Hunter, Incident Responder">
 <meta property="profile:first_name" content="Hussein">
 <meta property="profile:last_name" content="Dheyaa">
 <meta property="profile:username" content="oph">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Hussein Dheyaa (oph) — SOC Analyst &amp; Threat Hunter">
-<meta name="twitter:description" content="SOC analyst, threat hunter and incident responder. Splunk and ELK alert triage, DFIR, and CTF challenge design.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hussein Dheyaa (oph) · SOC Analyst &amp; Threat Hunter">
+<meta name="twitter:description" content="SOC analyst, threat hunter and incident responder in Baghdad. Alert triage in Splunk and ELK, DFIR, and CTF challenge design. Open to SOC L1/L2 roles.">
+<meta name="twitter:image" content="https://op-h.tech/og.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&amp;family=Orbitron:wght@700;900&amp;display=swap">
+<link rel="preload" href="./fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/fira-code.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/fira-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./style.css">
 
 <script type="application/ld+json">
@@ -35,8 +42,10 @@
   "name": "Hussein Dheyaa",
   "alternateName": "oph",
   "url": "https://op-h.tech/",
+  "image": "https://op-h.tech/og.png",
   "email": "mailto:husseindeaaj@gmail.com",
   "jobTitle": "SOC Analyst",
+  "seeks": { "@type": "Demand", "description": "SOC L1/L2 analyst roles" },
   "worksFor": { "@type": "Organization", "name": "OP Security", "url": "https://opsecurity.dev" },
   "description": "SOC analyst, threat hunter and incident responder.",
   "address": { "@type": "PostalAddress", "addressLocality": "Baghdad", "addressCountry": "IQ" },
@@ -46,7 +55,8 @@
   "sameAs": [
     "https://www.linkedin.com/in/husseindeaa/",
     "https://github.com/op-h",
-    "https://tryhackme.com/p/oph"
+    "https://tryhackme.com/p/oph",
+    "https://oph.opsecurity.dev/"
   ]
 }
 </script>
@@ -74,7 +84,7 @@
 <main id="main" tabindex="-1">
 
   <header class="section hero">
-    <div class="card">
+    <div class="card hero-card">
       <div class="term-bar" aria-hidden="true">
         <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
         <span class="term-title">oph@baghdad: ~</span>
@@ -97,40 +107,39 @@
       </p>
 
       <h1>Hussein Dheyaa</h1>
-      <p class="tagline">SOC Analyst &middot; Threat Hunter &middot; Incident Responder</p>
+      <p class="tagline">SOC Analyst <span class="sep" aria-hidden="true">/</span> Threat Hunter <span class="sep" aria-hidden="true">/</span> Incident Responder</p>
+      <p class="status"><span class="pulse" aria-hidden="true"></span>Open to SOC L1/L2 roles</p>
 
       <dl class="fetch">
-        <div><dt>Degree</dt><dd>B.E. Cybersecurity &mdash; Middle Technical University</dd></div>
-        <div><dt>College</dt><dd>Electrical and Electronic Technology</dd></div>
+        <div><dt>Degree</dt><dd>B.E. Cybersecurity, Middle Technical University</dd></div>
         <div><dt>Location</dt><dd>Baghdad, Iraq</dd></div>
         <div><dt>Focus</dt><dd>Alert triage, DFIR, threat hunting, CTF design</dd></div>
         <div><dt>Stack</dt><dd>Splunk &middot; Elastic &middot; Snort &middot; ATT&amp;CK &middot; Kali &middot; Docker</dd></div>
-        <div><dt>GPA</dt><dd>4.0 &mdash; 95%</dd></div>
+        <div><dt>GPA</dt><dd>4.0 (95%)</dd></div>
       </dl>
 
       <p class="hero-cta">
         <a class="btn btn-primary" href="#contact">Get in touch</a>
         <a class="btn" href="#projects">See projects</a>
-        <a class="btn" href="./Hussein_Dheyaa_CV.pdf" download>Download CV <span aria-hidden="true">&middot;</span> PDF</a>
+        <a class="btn" href="./Hussein_Dheyaa_CV.pdf" download aria-label="Download CV (PDF)"><span class="i i-down" aria-hidden="true"></span><span><span class="btn-long">Download </span>CV</span></a>
       </p>
     </div>
   </header>
 
   <section id="summary" class="section" aria-labelledby="summary-h">
     <div class="card" data-reveal>
-      <p class="badge">01 &mdash; whoami</p>
       <h2 id="summary-h">Summary</h2>
-      <p class="lede">Blue team analyst with hands-on experience triaging alerts in Splunk and running
-        investigations in ELK/Kibana. I came to defense from the offensive side &mdash; a couple of years
-        of CTF work in web exploitation, cryptography, and reverse engineering &mdash; so I tend to read an
-        alert by asking how I would have caused it. Comfortable working in Kali and Docker, with INE
-        certifications in incident response, threat hunting and digital forensics (eCIR, eCTHP, eCDFP). I also build CTF challenges, not just solve them.</p>
+      <p class="lede">I&rsquo;m a blue team analyst with hands-on experience triaging alerts in Splunk and
+        running investigations in ELK/Kibana. I got into defense through offense: a couple of years of CTFs
+        in web exploitation, cryptography and reverse engineering. So when an alert comes in, I ask how I
+        would have caused it. I&rsquo;m comfortable in Kali and Docker, and I hold INE&rsquo;s incident
+        response, threat hunting and digital forensics certifications (eCIR, eCTHP, eCDFP). I also write
+        CTF challenges for other players, and I build my own security tools, including a home SIEM.</p>
     </div>
   </section>
 
   <section id="experience" class="section" aria-labelledby="experience-h">
     <div class="card" data-reveal>
-      <p class="badge">02 &mdash; field work</p>
       <h2 id="experience-h">Experience</h2>
       <ol class="timeline">
         <li>
@@ -138,11 +147,11 @@
             <h3>Founder</h3>
             <span class="t-date"><time datetime="2024-06">Jun 2024</time> &ndash; Present</span>
           </div>
-          <p class="t-org">OP Security &mdash; Cybersecurity company &middot; Baghdad, Iraq</p>
+          <p class="t-org">OP Security, a cybersecurity company &middot; Baghdad, Iraq</p>
           <ul>
-            <li>Security advisory, infrastructure and security frameworks for organisations in Iraq.
-              <a class="ilink" href="https://opsecurity.dev" target="_blank" rel="noopener noreferrer">opsecurity.dev<span aria-hidden="true"> &#8599;</span></a></li>
-            <li>Publishes threat briefs and practical security steps in English and Arabic on Instagram, <a class="ilink" href="https://www.instagram.com/opsecurity.dev/" target="_blank" rel="noopener noreferrer">@opsecurity.dev<span aria-hidden="true"> &#8599;</span></a></li>
+            <li>We help organisations in Iraq with security advice, infrastructure and security frameworks.
+              <a class="ilink" href="https://opsecurity.dev" target="_blank" rel="noopener noreferrer">opsecurity.dev<span class="i i-ext" aria-hidden="true"></span></a></li>
+            <li>We post threat briefs and practical security steps in English and Arabic on Instagram at <a class="ilink" href="https://www.instagram.com/opsecurity.dev/" target="_blank" rel="noopener noreferrer">@opsecurity.dev<span class="i i-ext" aria-hidden="true"></span></a></li>
           </ul>
         </li>
         <li>
@@ -150,13 +159,13 @@
             <h3>Summer Intern</h3>
             <span class="t-date"><time datetime="2026-07">Jul 2026</time> &ndash; <time datetime="2026-08">Aug 2026</time></span>
           </div>
-          <p class="t-org">Ministry of Interior &mdash; Cybersecurity Directorate &middot; Baghdad, Iraq</p>
+          <p class="t-org">Ministry of Interior, Cybersecurity Directorate &middot; Baghdad, Iraq</p>
           <ul>
-            <li><strong>Placed 1st out of 1200 participants</strong> in the programme&rsquo;s final Capture The Flag competition.
-              <a class="ilink" href="https://www.linkedin.com/feed/update/urn:li:activity:7488702947812626432/" target="_blank" rel="noopener noreferrer">announcement<span aria-hidden="true"> &#8599;</span></a></li>
-            <li>Network security fundamentals: TCP/IP analysis, packet inspection with Wireshark, and firewall configuration.</li>
-            <li>System hardening for Linux and Windows: access control, service reduction, and logging.</li>
-            <li>Offensive and defensive techniques: reconnaissance and exploitation with Nmap and Metasploit, incident response, and digital forensics.</li>
+            <li><strong>Took 1st place out of 1,200 participants</strong> in the programme&rsquo;s final Capture The Flag.
+              <a class="ilink" href="https://www.linkedin.com/feed/update/urn:li:activity:7488702947812626432/" target="_blank" rel="noopener noreferrer">announcement<span class="i i-ext" aria-hidden="true"></span></a></li>
+            <li>Practised TCP/IP analysis, packet inspection in Wireshark and firewall configuration.</li>
+            <li>Hardened Linux and Windows machines: tighter access control, fewer running services, proper logging.</li>
+            <li>Ran reconnaissance and exploitation with Nmap and Metasploit, then worked the defensive side with incident response and digital forensics.</li>
           </ul>
         </li>
         <li>
@@ -164,11 +173,11 @@
             <h3>Security Researcher <span class="pill">Internship</span></h3>
             <span class="t-date"><time datetime="2025-07">Jul 2025</time> &ndash; <time datetime="2025-09">Sep 2025</time></span>
           </div>
-          <p class="t-org">Middle Technical University &mdash; Cybersecurity Engineering Department &middot; Baghdad, Iraq</p>
+          <p class="t-org">Middle Technical University, Cybersecurity Engineering Department &middot; Baghdad, Iraq</p>
           <ul>
-            <li>Network assessments: packet inspection, traffic analysis, firewall configuration.</li>
-            <li>Hardened Linux and Windows systems using Wireshark, Nmap, and Metasploit.</li>
-            <li>Automated routine security and network scanning tasks with Python.</li>
+            <li>Ran network assessments covering packet inspection, traffic analysis and firewall configuration.</li>
+            <li>Hardened Linux and Windows systems with Wireshark, Nmap and Metasploit.</li>
+            <li>Wrote Python scripts to automate routine security checks and network scans.</li>
           </ul>
         </li>
         <li>
@@ -176,10 +185,10 @@
             <h3>B.E. in Cybersecurity</h3>
             <span class="t-date"><time datetime="2023-10">Oct 2023</time> &ndash; <time datetime="2027-06">Jun 2027</time></span>
           </div>
-          <p class="t-org">Middle Technical University &mdash; College of Electrical and Electronic Technology &middot; Baghdad, Iraq</p>
+          <p class="t-org">Middle Technical University, College of Electrical and Electronic Technology &middot; Baghdad, Iraq</p>
           <ul>
             <li>Coursework: Network Defense, Digital Forensics, Ethical Hacking &amp; Penetration Testing, Cybersecurity Governance, Artificial Intelligence, Web Applications Security.</li>
-            <li>GPA 4.0 &mdash; grade A (95%).</li>
+            <li>GPA 4.0, grade A (95%).</li>
           </ul>
         </li>
       </ol>
@@ -188,102 +197,148 @@
 
   <section id="certifications" class="section" aria-labelledby="certifications-h">
     <div class="card" data-reveal>
-      <p class="badge">03 &mdash; verified</p>
       <h2 id="certifications-h">Certifications</h2>
-      <p class="lede">Every badge links straight to its issuer&rsquo;s verification page.</p>
+      <p class="lede">Each one links to the issuer&rsquo;s own verification page.</p>
       <ul class="certs">
         <li><a href="https://certs.ine.com/0b5874f8-7807-44c7-8beb-4a5bc73573cc#acc.5Kro1cHj" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">Certified Digital Forensics Professional</span><span class="c-code">eCDFP</span>
-          <span class="c-org">INE &middot; Sep 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">eCDFP</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">Certified Digital Forensics Professional</span>
+          <span class="c-org"><span>INE</span><span>Sep 2026</span></span></a></li>
         <li><a href="https://certs.ine.com/1fb95ccd-e1c5-477a-b79a-18f092f645e7#acc.dLxMb0HN" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">Certified Threat Hunting Professional</span><span class="c-code">eCTHP</span>
-          <span class="c-org">INE &middot; Sep 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">eCTHP</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">Certified Threat Hunting Professional</span>
+          <span class="c-org"><span>INE</span><span>Sep 2026</span></span></a></li>
         <li><a href="https://assets.tryhackme.com/certification-certificate/6a6a9be786f67e2aa70aea76.pdf" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">Security Analyst Level 1</span><span class="c-code">SAL1</span>
-          <span class="c-org">TryHackMe &middot; Jul 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">SAL1</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">Security Analyst Level 1</span>
+          <span class="c-org"><span>TryHackMe</span><span>Jul 2026</span></span></a></li>
         <li><a href="https://tryhackme.com/certificate/THM-LKF0UZEZBO" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">SOC Level 1</span><span class="c-code">SOC1</span>
-          <span class="c-org">TryHackMe &middot; Jul 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">SOC1</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">SOC Level 1</span>
+          <span class="c-org"><span>TryHackMe</span><span>Jul 2026</span></span></a></li>
         <li><a href="https://certs.ine.com/4de7f055-30ed-4b3e-aa5e-319c190d6fb4#acc.wYrV8BRl" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">Certified Incident Responder</span><span class="c-code">eCIR</span>
-          <span class="c-org">INE &middot; Aug 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">eCIR</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">Certified Incident Responder</span>
+          <span class="c-org"><span>INE</span><span>Aug 2026</span></span></a></li>
         <li><a href="https://courses.redteamleaders.com/exam-completion/75958707e53ce23e" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">Certified Cybersecurity Educator Professional</span><span class="c-code">CCEP</span>
-          <span class="c-org">Red Team Leaders &middot; Apr 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">CCEP</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">Certified Cybersecurity Educator Professional</span>
+          <span class="c-org"><span>Red Team Leaders</span><span>Apr 2026</span></span></a></li>
         <li><a href="https://www.skillfront.com/certifications/SkillFront-SFE016875ec7cb73-12206033248932.pdf" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">ISO/IEC 27001 Information Security Associate</span><span class="c-code">ISO 27001</span>
-          <span class="c-org">SkillFront &middot; Aug 2026</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">ISO 27001</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">ISO/IEC 27001 Information Security Associate</span>
+          <span class="c-org"><span>SkillFront</span><span>Aug 2026</span></span></a></li>
         <li><a href="https://certificates.cs50.io/0f4da97e-4e7f-454b-9c8f-86ba7f904bcb.pdf?size=letter" target="_blank" rel="noopener noreferrer">
-          <span class="c-name">CS50x &amp; CS50 Cybersecurity</span><span class="c-code">CS50</span>
-          <span class="c-org">Harvard University &middot; Sep 2024</span><span class="c-verify">&lsaquo; verify &rsaquo;</span></a></li>
+          <span class="c-top"><span class="c-code">CS50</span><span class="c-verify">Verify<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <span class="c-name">CS50x &amp; CS50 Cybersecurity</span>
+          <span class="c-org"><span>Harvard University</span><span>Sep 2024</span></span></a></li>
       </ul>
     </div>
   </section>
 
   <section id="skills" class="section" aria-labelledby="skills-h">
     <div class="card" data-reveal>
-      <p class="badge">04 &mdash; toolkit</p>
       <h2 id="skills-h">Skills</h2>
       <div class="skills">
-        <div><h3><span aria-hidden="true">// </span>Languages</h3><ul><li>Python</li><li>SQL</li><li>C / C++</li></ul></div>
-        <div><h3><span aria-hidden="true">// </span>Blue Team</h3><ul><li>Splunk</li><li>Elastic / Kibana</li><li>Snort</li><li>MITRE ATT&amp;CK</li><li>Wireshark</li><li>DFIR</li></ul></div>
-        <div><h3><span aria-hidden="true">// </span>Red Team</h3><ul><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li><li>Web Exploitation</li><li>Cryptography</li><li>Reverse Engineering</li></ul></div>
-        <div><h3><span aria-hidden="true">// </span>AI Security</h3><ul><li>Prompt Injection</li><li>LLM Jailbreaking</li></ul></div>
-        <div><h3><span aria-hidden="true">// </span>Platform</h3><ul><li>Kali Linux</li><li>Docker</li><li>Windows Hardening</li></ul></div>
+        <div><h3>Blue Team</h3><ul><li>Splunk</li><li>Elastic / Kibana</li><li>Snort</li><li>MITRE ATT&amp;CK</li><li>Wireshark</li><li>DFIR</li></ul></div>
+        <div><h3>Red Team</h3><ul><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li><li>Web Exploitation</li><li>Cryptography</li><li>Reverse Engineering</li></ul></div>
+        <div><h3>Languages</h3><ul><li>Python</li><li>Rust</li><li>TypeScript</li><li>SQL</li><li>C / C++</li></ul></div>
+        <div><h3>Platform</h3><ul><li>Kali Linux</li><li>Kali NetHunter</li><li>Docker</li><li>Windows Hardening</li><li>Windows ETW</li></ul></div>
+        <div><h3>AI Security</h3><ul><li>Prompt Injection</li><li>LLM Jailbreaking</li></ul></div>
       </div>
     </div>
   </section>
 
   <section id="projects" class="section" aria-labelledby="projects-h">
     <div class="card" data-reveal>
-      <p class="badge">05 &mdash; build log</p>
       <h2 id="projects-h">Projects</h2>
       <ul class="projects">
-        <li><a href="https://github.com/op-h/nmap-studio" target="_blank" rel="noopener noreferrer">
-          <h3>Nmap Studio</h3>
-          <span class="p-role">Creator</span>
-          <p>Free GUI for nmap with a live scan countdown, 600+ NSE scripts with risk levels, and exports to
-             HTML, CSV, JSON and Markdown.</p>
-          <span class="p-tech">Python &middot; Qt</span></a></li>
-        <li><a href="https://op-h.github.io/datacenter-ghost-ctf/" target="_blank" rel="noopener noreferrer">
-          <h3>Datacenter Ghost</h3>
-          <span class="p-role">Creator</span>
-          <p>Browser-only DFIR CTF: 19 log sources in an in-browser SQLite console, and one insider to find.
-             Playable online.</p>
-          <span class="p-tech">HTML &middot; JavaScript &middot; SQLite (WASM)</span></a></li>
-        <li><a href="https://github.com/op-h/Phishing_Simulator" target="_blank" rel="noopener noreferrer">
+        <li class="is-featured"><a class="p-card" href="https://github.com/op-h/OPH-S" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>OPH-S: Home SIEM &amp; Intrusion Detection</h3>
+          <p>A SIEM and IDS for a home network, run from one Windows PC. It becomes the router&rsquo;s DNS
+             resolver, so every device shows up with nothing installed on it. Leak Check compares that view
+             with Windows&rsquo; own DNS events (ETW) and names the app or device that slips past protection.
+             Threat intel comes from five public feeds, and agents connect over pinned TLS.</p>
+          <span class="p-tech">Rust &middot; Tauri &middot; Windows ETW &middot; Kotlin &middot; Threat intel feeds</span></a></li>
+        <li><div class="p-card">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind is-live">2 cases</span></span>
+          <h3>Datacenter Ghost 1 &amp; 2</h3>
+          <p>Two DFIR CTFs that run entirely in the browser. In the first you correlate 19 log sources in a
+             SQLite console to catch an insider. The sequel adds nine sources (VPN, MDM, CASB, directory and
+             file-server audit, the broker&rsquo;s mailbox) and three convincing suspects; every answer is
+             backed by at least two independent sources.</p>
+          <span class="p-links">
+            <a class="ilink" href="https://op-h.github.io/datacenter-ghost-ctf/" target="_blank" rel="noopener noreferrer">Play case 1<span class="i i-ext" aria-hidden="true"></span></a>
+            <a class="ilink" href="https://op-h.github.io/datacenter-ghost-2/" target="_blank" rel="noopener noreferrer">Play case 2<span class="i i-ext" aria-hidden="true"></span></a>
+          </span>
+          <span class="p-tech">HTML &middot; JavaScript &middot; SQLite (WASM)</span></div></li>
+        <li><a class="p-card" href="https://github.com/op-h/Phishing_Simulator" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Lead Architect</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
           <h3>SOC Training &amp; Phishing Simulation Platform</h3>
-          <span class="p-role">Lead Architect</span>
-          <p>Multi-vector security awareness platform (phishing, smishing, vishing, whaling) with campaign
-             telemetry, resilience scoring, and exportable audit reports. Led architecture and a team of
-             three; deployed via Docker with managed Postgres.</p>
+          <p>A security awareness platform for phishing, smishing, vishing and whaling campaigns. It tracks
+             each campaign, scores how resilient people are and exports audit reports. I led the
+             architecture and a team of three, and we deployed it with Docker and managed Postgres.</p>
           <span class="p-tech">Next.js &middot; TypeScript &middot; PostgreSQL &middot; Prisma &middot; Docker</span></a></li>
-        <li><a href="https://github.com/op-h/wctfcv" target="_blank" rel="noopener noreferrer">
-          <h3>&ldquo;wctfsv&rdquo; Web CTF Solver</h3>
-          <span class="p-role">Creator</span>
-          <p>Modular CLI toolkit for authorized web pentesting: SQLi/XSS detection, directory and subdomain
-             enumeration, header/cookie/source analysis, and a chained scan mode with JSON reporting.
-             Multi-threaded, with auth and custom-header support.</p>
+        <li><a class="p-card" href="https://github.com/op-h/wctfcv" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>wctfsv: Web CTF Solver</h3>
+          <p>A modular command-line toolkit for authorized web pentesting. It detects SQLi and XSS,
+             enumerates directories and subdomains, checks headers, cookies and page source, and can chain
+             it all into one scan with a JSON report. It is multi-threaded and supports auth and custom
+             headers.</p>
           <span class="p-tech">Python &middot; Kali Linux</span></a></li>
-        <li><a href="https://op-h.github.io/cyberpath/" target="_blank" rel="noopener noreferrer">
-          <h3>&ldquo;Cyberpath&rdquo; Learning Roadmap Builder</h3>
-          <span class="p-role">Creator</span>
-          <p>Single-page app generating personalised, shareable cybersecurity learning roadmaps across six
-             tracks, scaled to the learner&rsquo;s experience, pace, and budget. URL-encoded state,
-             dependency-free PDF export, WCAG 2.2 AA.</p>
-          <span class="p-tech">Vanilla JavaScript &middot; CSS &middot; HTML &mdash; zero dependencies</span></a></li>
+        <li><a class="p-card" href="https://github.com/op-h/kali-nethunter-blueprint" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>Kali NetHunter Blueprint</h3>
+          <p>A reproducible recipe for full Kali NetHunter on a rooted Android phone: a custom kernel with
+             USB HID and Wi-Fi injection, an RTL8812BU driver shipped as a Magisk module for monitor mode on
+             an external adapter, bootloop-safe flashing with a tested restore path, and a one-tap launcher
+             app. Built and tested on a Galaxy Note 9 running LineageOS 20.</p>
+          <span class="p-tech">Linux kernel &middot; Shell &middot; Magisk &middot; Android</span></a></li>
+        <li><a class="p-card" href="https://github.com/op-h/nmap-studio" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>Nmap Studio</h3>
+          <p>A free GUI for nmap. It counts down live while a scan runs, lists 600+ NSE scripts with
+             their risk levels, and exports results to HTML, CSV, JSON or Markdown.</p>
+          <span class="p-tech">Python &middot; Qt</span></a></li>
+        <li><a class="p-card" href="https://github.com/op-h/HDJLabs" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>HDJLabs: Locked-down Exams</h3>
+          <p>Build an exam and ship it as one encrypted Windows .exe. The exam locks the PC until it is
+             submitted, saves answers encrypted so they survive crashes, and every submission is re-graded
+             on the teacher&rsquo;s PC so a score can&rsquo;t be faked. It runs over the classroom network
+             with no internet, accounts or server.</p>
+          <span class="p-tech">Rust &middot; Windows 7&ndash;11</span></a></li>
+        <li><a class="p-card" href="https://github.com/op-h/AudioSeal-WebApp" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind">Source<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>AudioSeal: Audio Steganography</h3>
+          <p>Hides text inside audio files with LSB steganography. Each byte is wrapped in a Hamming (7,4)
+             code first, so the message can still be recovered after small errors in a noisy channel.</p>
+          <span class="p-tech">Python &middot; Flask &middot; NumPy</span></a></li>
+        <li><a class="p-card" href="https://op-h.github.io/cyberpath/" target="_blank" rel="noopener noreferrer">
+          <span class="p-top"><span class="p-role">Creator</span><span class="p-kind is-live">Open app<span class="i i-ext" aria-hidden="true"></span></span></span>
+          <h3>Cyberpath: Learning Roadmap Builder</h3>
+          <p>A single-page app that builds a personal cybersecurity learning roadmap across six tracks,
+             sized to your experience, pace and budget. The whole roadmap lives in the URL, so you can share
+             it, and it exports to PDF with no libraries. It meets WCAG 2.2 AA.</p>
+          <span class="p-tech">Vanilla JavaScript &middot; CSS &middot; HTML &middot; no dependencies</span></a></li>
       </ul>
     </div>
   </section>
 
   <section id="contact" class="section" aria-labelledby="contact-h">
     <div class="card" data-reveal>
-      <p class="badge">06 &mdash; establish connection</p>
       <h2 id="contact-h">Contact</h2>
-      <p class="lede">Baghdad, Iraq &middot; <a class="ilink" href="tel:+9647761781031">+964 776 178 1031</a></p>
+      <p class="lede">Open to SOC L1/L2 roles. Baghdad, Iraq &middot; <a class="ilink" href="tel:+9647761781031">+964 776 178 1031</a></p>
+      <div class="email-row">
+        <a class="email" href="mailto:husseindeaaj@gmail.com"><span class="i i-mail" aria-hidden="true"></span>husseindeaaj@gmail.com</a>
+        <button class="btn btn-ghost copy" type="button" data-copy="husseindeaaj@gmail.com" hidden><span class="i i-copy" aria-hidden="true"></span><span class="copy-label">Copy</span></button>
+        <span class="sr-only" role="status" aria-live="polite" id="copy-status"></span>
+      </div>
       <ul class="links">
-        <li><a class="btn btn-primary" href="mailto:husseindeaaj@gmail.com">Email</a></li>
-        <li><a class="btn" href="./Hussein_Dheyaa_CV.pdf" download>Download CV (PDF)</a></li>
+        <li><a class="btn btn-primary" href="mailto:husseindeaaj@gmail.com">Email me</a></li>
+        <li><a class="btn" href="./Hussein_Dheyaa_CV.pdf" download aria-label="Download CV (PDF)"><span class="i i-down" aria-hidden="true"></span><span><span class="btn-long">Download </span>CV</span></a></li>
         <li><a class="btn" href="https://www.linkedin.com/in/husseindeaa/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         <li><a class="btn" href="https://github.com/op-h" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li><a class="btn" href="https://t.me/op_h11" target="_blank" rel="noopener noreferrer">Telegram</a></li>
@@ -296,17 +351,18 @@
 
 <nav class="tabbar" aria-label="Section navigation">
   <ul>
-    <li><a class="tab nav-link" href="#summary"><span class="tab-num">01</span><span class="tab-name">Bio</span></a></li>
-    <li><a class="tab nav-link" href="#experience"><span class="tab-num">02</span><span class="tab-name">Work</span></a></li>
-    <li><a class="tab nav-link" href="#certifications"><span class="tab-num">03</span><span class="tab-name">Certs</span></a></li>
-    <li><a class="tab nav-link" href="#skills"><span class="tab-num">04</span><span class="tab-name">Skills</span></a></li>
-    <li><a class="tab nav-link" href="#projects"><span class="tab-num">05</span><span class="tab-name">Build</span></a></li>
-    <li><a class="tab nav-link" href="#contact"><span class="tab-num">06</span><span class="tab-name">Contact</span></a></li>
+    <li><a class="tab nav-link" href="#summary">About</a></li>
+    <li><a class="tab nav-link" href="#experience">Work</a></li>
+    <li><a class="tab nav-link" href="#certifications">Certs</a></li>
+    <li><a class="tab nav-link" href="#skills">Skills</a></li>
+    <li><a class="tab nav-link" href="#projects">Projects</a></li>
+    <li><a class="tab nav-link" href="#contact">Contact</a></li>
   </ul>
 </nav>
 
 <footer class="footer">
-  <p>&copy; <span>2026</span> Hussein Dheyaa &mdash; <span class="mono">oph</span></p>
+  <p>&copy; 2026 Hussein Dheyaa <span class="sep" aria-hidden="true">/</span> <span class="mono">oph</span></p>
+  <a class="to-top" href="#main">Back to top<span class="i i-up" aria-hidden="true"></span></a>
 </footer>
 
 <script src="./app.js" defer></script>
