@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "postbuild": "node build-post.mjs"
+    "postbuild": "node build-post.mjs",
+    "cv": "node cv/build.mjs"
   },
   "devDependencies": {
+    "playwright": "^1.65.2",
     "vite": "^5.0.0"
   }
 }
